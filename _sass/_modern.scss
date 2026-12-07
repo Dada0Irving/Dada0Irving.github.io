@@ -598,12 +598,14 @@ a.inst, .prof {
 
 .news-embed {
   margin: 0.7em 0 0.4em;
-  max-width: 504px;
+  width: 100%;
 
   iframe {
     display: block;
     width: 100%;
-    border: 0;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 1px solid $hairline;
     border-radius: 12px;
     background: #fff;
   }
@@ -622,4 +624,72 @@ a.inst, .prof {
   border-left: 1px solid $hairline;
   color: $muted;
   font-variant-numeric: tabular-nums;
+}
+
+/* --------------------------------------------------------------------------
+   Professional typography (after raynez.art): Helvetica, black text,
+   medium-weight headings, serif small-caps site title, rectangular photo
+   -------------------------------------------------------------------------- */
+
+body {
+  color: #111;
+  font-size: 15px;
+}
+
+.page__content,
+.archive {
+  font-size: 15px;
+
+  p, li { line-height: 1.6; }
+
+  h2 {
+    font-weight: 500;
+    font-size: 1.45rem;
+    letter-spacing: 0;
+
+    &:after { display: none; }
+  }
+
+  a { font-weight: 600; }
+}
+
+.page__title {
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.pub__title { font-weight: 500; font-size: 1.02rem; }
+.pubs-sub { font-weight: 500; }
+
+.greedy-nav .masthead__menu-item--lg a {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.greedy-nav a {
+  font-weight: 500;
+  color: #6b7280;
+
+  &:hover { color: #111; }
+}
+
+.sidebar .author__name {
+  font-weight: 600;
+}
+
+.sidebar .author__avatar img {
+  border-radius: 12px;
+  width: 100%;
+  max-width: 200px;
+  box-shadow: 0 2px 10px rgba(16, 24, 40, 0.10);
+}
+
+@media (max-width: 924px) {
+  .sidebar .author__avatar img {
+    width: 56px;
+    border-radius: 8px;
+  }
 }
