@@ -732,24 +732,25 @@ $lei-link: #1f7fa8;
 /* Grid */
 .home {
   display: grid;
-  grid-template-columns: 300px minmax(0, 1fr);
+  grid-template-columns: 30% minmax(0, 1fr);
   grid-template-areas:
     "profile main"
     "news    main";
   grid-template-rows: auto 1fr;
-  column-gap: 3.5em;
-  max-width: 1200px;
-  margin: 2.5em auto 3em;
-  padding: 0 1.5em;
+  column-gap: 3em;
+  max-width: none;
+  margin: 2.5em 0 3em;
+  padding: 0 3em;
 }
 
 .home__profile { grid-area: profile; }
-.home__main    { grid-area: main; float: none; width: auto; padding: 0; margin: 0; }
+.home__main    { grid-area: main; float: none; width: auto; max-width: none; padding: 0; margin: 0; }
 .home__news    { grid-area: news; margin-top: 2em; align-self: start; }
 
 .home__photo {
   display: block;
   width: 100%;
+  max-width: 360px;
   border-radius: 14px;
   margin-bottom: 1.1em;
 }
