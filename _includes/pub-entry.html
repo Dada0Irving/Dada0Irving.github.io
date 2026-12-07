@@ -1,0 +1,25 @@
+{% comment %} One publication entry. Pass the entry as include.pub {% endcomment %}
+{% assign pub = include.pub %}
+<li class="pub{% if pub.selected %} pub--selected{% endif %}">
+  <div class="pub__thumb">
+    {% if pub.image %}
+      <img src="{{ pub.image | relative_url }}" alt="" loading="lazy">
+    {% else %}
+      <span class="pub__tile" aria-hidden="true">{{ pub.venue }}</span>
+    {% endif %}
+  </div>
+  <div class="pub__body">
+    <div class="pub__title">{{ pub.title }}</div>
+    <div class="pub__authors">{{ pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+    <div class="pub__venue">
+      <span class="pub__badge">{{ pub.venue }}</span>
+      {% if pub.venue_full %}<span class="pub__venue-full">{{ pub.venue_full }}</span>{% endif %}
+    </div>
+    {% if pub.links %}
+      <div class="pub__links">
+        {% for l in pub.links %}<a class="pub__btn" href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
+      </div>
+    {% endif %}
+    {% if pub.note %}<p class="pub__note">{{ pub.note }}</p>{% endif %}
+  </div>
+</li>

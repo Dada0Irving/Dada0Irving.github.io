@@ -1,0 +1,27 @@
+# Recent News — newest first.
+# date: shown as written (e.g. "2026 / 05").  text: Markdown is allowed.
+# The first 5 items are shown; the rest go under "Show more".
+
+- date: "2026"
+  text: "Our paper **Understanding Community-Level Blocklists in Decentralized Social Media** will appear at CSCW 2026."
+
+- date: "2026"
+  text: "Reviewing for CHI 2026 and Digital Health."
+
+- date: "2025 / 08"
+  text: "Started my Ph.D. in Computer Science at Georgia Tech, joining the Social Dynamics and Wellbeing Lab with Dr. Munmun De Choudhury."
+
+- date: "2025 / 05"
+  text: "Finished my M.S. in Computer Science at Princeton University."
+
+- date: "2025"
+  text: "**Understanding Decentralized Social Feed Curation on Mastodon** was published at CSCW 2025."
+
+- date: "2024 / 08"
+  text: "Wrapped up my summer at the Stanford Social Media Lab with Dr. Sunny Liu and Dr. Jeff Hancock. Our AI chatbots in healthcare study was presented as an oral talk at PRISM 2024."
+
+- date: "2024"
+  text: "**Mapping out the Ecosystem of Independent Food Delivery Platforms** was published at CSCW 2024."
+
+- date: "2023"
+  text: "Co-organized the Princeton Decentralized Social Media Workshop."

@@ -1,0 +1,88 @@
+# Publications shown on the homepage, newest first.
+#
+# Fields
+#   title    : paper title
+#   authors  : Markdown; put your own name in **bold**. Use * for equal contribution.
+#   venue    : short badge text, e.g. "CSCW 2026"
+#   venue_full (optional): longer venue line under the badge
+#   image    (optional): teaser image path, e.g. /images/pubs/blocklists.png
+#                        Without an image, a colored tile with the venue is shown.
+#   links    (optional): list of {name, url} buttons (Paper, arXiv, Code, ...)
+#   note     (optional): one or two sentences describing the work
+#   selected (optional): true to show under "Selected"
+#   type     : publication | manuscript
+
+- title: "Understanding Community-Level Blocklists in Decentralized Social Media"
+  authors: "**Owen Xingjian Zhang**, Sohyeon Hwang, Yuhan Liu, Manoel Horta Ribeiro, Andrés Monroy-Hernández"
+  venue: "CSCW 2026"
+  venue_full: "Full Paper"
+  type: publication
+  selected: true
+  note: "How communities on Mastodon build and share blocklists, based on a categorized, crowdsourced database of blocked instances built with moderators."
+
+- title: "Understanding Decentralized Social Feed Curation on Mastodon"
+  authors: "Yuhan Liu, Emmy Song, **Owen Xingjian Zhang**, Jewel Merriman, Lei Zhang, Andrés Monroy-Hernández"
+  venue: "CSCW 2025"
+  venue_full: "Full Paper"
+  type: publication
+  selected: true
+
+- title: "Dr. GPT in Campus Counseling: Understanding Higher Education Students' Opinions on LLM-assisted Mental Health Services"
+  authors: "**Owen Xingjian Zhang**, Shuyao Zhou, Jiayi Geng, Yuhan Liu, Sunny Xun Liu"
+  venue: "CSCW 2024"
+  venue_full: "Workshop"
+  type: publication
+  selected: true
+  links:
+    - name: arXiv
+      url: "https://arxiv.org/abs/2409.17572"
+
+- title: "Mapping out the Ecosystem of Independent Food Delivery Platforms"
+  authors: "Yuhan Liu, Amna Liaqat, **Owen Xingjian Zhang**, Mariana Consuelo Fernandez, Vibhav Nanda, Ankhitha Manjunatha, Alexander Yang, Orestis Papakyriakopoulos, Andrés Monroy-Hernández"
+  venue: "CSCW 2024"
+  venue_full: "Full Paper"
+  type: publication
+  links:
+    - name: arXiv
+      url: "https://arxiv.org/abs/2402.14159"
+
+- title: "The Change of Attitudes and Perceived Effectiveness in First-Time Online Instructors During COVID-19"
+  authors: "**Owen Xingjian Zhang**, Tiffany Li, Karrie Karahalios"
+  venue: "UIUC 2023"
+  venue_full: "Senior Thesis"
+  type: publication
+
+- title: "Pictures Tell a Thousand Words: Using Computer Vision to Explore Trolls' Visual Strategies"
+  authors: "Maggie Zhang, **Owen Xingjian Zhang**, Ruisong Li"
+  venue: "CVSS 2022"
+  venue_full: "Workshop"
+  type: publication
+
+- title: "Crumbl: An Awareness-Enhancing Tool for Cookie Collection"
+  authors: "Yi-Shyuan Chiang, Ho Shan Lam, **Owen Xingjian Zhang**, Eshwar Chandrasekharan"
+  venue: "SOUPS 2022"
+  venue_full: "Poster"
+  type: publication
+  links:
+    - name: Paper
+      url: "https://www.usenix.org/system/files/soups2022-poster53_chiang_abstract_final.pdf"
+
+- title: "Comparing AI Roles and Support Types in Digital Health: A Randomized Factorial Experiment with Patients and Providers"
+  authors: "**Owen Xingjian Zhang**, Sunny Xun Liu, Ilana Shumsky, Jeffrey Hancock, Munmun De Choudhury"
+  venue: "JMIR AI"
+  venue_full: "Preprint, under review"
+  type: manuscript
+  selected: true
+  links:
+    - name: Preprint
+      url: "/files/jmir_preprint.pdf"
+
+- title: "Designing a Chatbot for Adolescent Mental Health Support: An Iterative Participatory Design Approach"
+  authors: "**Owen Xingjian Zhang**, Mohit Chandra, Dong Whi Yoo, John Constantino, Munmun De Choudhury"
+  venue: "In preparation"
+  type: manuscript
+
+- title: "Taxonomy of Adolescent Mental Health Stressors on Social Media: Opportunities for AI-Based Intervention"
+  authors: "**Owen Xingjian Zhang**, Mengting Tu, Mohit Chandra, Munmun De Choudhury"
+  venue: "In preparation"
+  type: manuscript
