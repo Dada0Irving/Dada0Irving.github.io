@@ -27,6 +27,8 @@ author_profile: true
 
 ## Publications
 
+<div class="pub-list" markdown="1">
+
 - **[P1]** **Owen Xingjian Zhang**, Shuyao Zhou, Jiayi Geng, Yuhan Liu, Sunny Xun Liu. (2024). [“Dr. GPT in Campus Counseling: Understanding Higher Education Students' Opinions on LLM-assisted Mental Health Services.”](https://arxiv.org/abs/2409.17572) *CSCW 2024 Workshop*.
 
 - **[P2]** **Owen Xingjian Zhang**, Sohyeon Hwang, Yuhan Liu, Manoel Horta Ribeiro, Andrés Monroy-Hernández. (2026). “Understanding Community-Level Blocklists in Decentralized Social Media.” *CSCW 2026 Full Paper*.
@@ -43,9 +45,14 @@ author_profile: true
 
 - **[P8]** **Owen Xingjian Zhang**, Sunny Xun Liu, Ilana Shumsky, Jeffrey Hancock, Munmun De Choudhury. (2026). [“Comparing AI Roles and Support Types in Digital Health: A Randomized Factorial Experiment with Patients and Providers.”](/files/jmir_preprint.pdf) *JMIR AI Preprint*.
 
+</div>
 
 ## Manuscripts in Preparation
+
+<div class="pub-list" markdown="1">
 
 - **[M1]** **Owen Xingjian Zhang**, Munmun De Choudhury. “Designing a Chatbot for Adolescent Mental Health Support: An Iterative Participatory Design Approach.” *Manuscript in preparation*.
 
 - **[M2]** **Owen Xingjian Zhang**, Mohit Chandra, Munmun De Choudhury. “A Taxonomy of Adolescent Mental Health Stressors on Social Media.” *Manuscript in preparation*.
+
+</div>

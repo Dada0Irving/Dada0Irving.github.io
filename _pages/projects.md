@@ -14,11 +14,15 @@ author_profile: true
 {% for post in site.publications reversed %}
   {% include archive-single.html %}
 {% endfor %} -->
-Project: MBaymax, a mental health specific supporting chatbot [Demo](https://mbaymax-79971309b29b.herokuapp.com/)
-![Image](MBaymax.png)
+<div class="project-list" markdown="1">
 
-Blog: Five Themes Discussed at Princeton’s Workshop on Decentralized Social Media [Link](https://freedom-to-tinker.com/2024/03/19/five-themes-discussed-at-princetons-workshop-on-decentralized-social-media/)
+- **MBaymax** — a mental-health-specific supportive chatbot. [Demo](https://mbaymax-79971309b29b.herokuapp.com/)
+  ![MBaymax screenshot](/_pages/MBaymax.png)
 
-Project: Graph Visualization on Music App [Video](https://www.youtube.com/watch?v=gTI0JKvbVX8)
+- **Blog:** Five Themes Discussed at Princeton’s Workshop on Decentralized Social Media. [Link](https://freedom-to-tinker.com/2024/03/19/five-themes-discussed-at-princetons-workshop-on-decentralized-social-media/)
 
-Project: Creative particle simulation using Clion, Cinder [Video](https://www.youtube.com/watch?v=3d94nCH5cv0&t=1s)
+- **Graph Visualization on Music App.** [Video](https://www.youtube.com/watch?v=gTI0JKvbVX8)
+
+- **Creative particle simulation** using CLion and Cinder. [Video](https://www.youtube.com/watch?v=3d94nCH5cv0&t=1s)
+
+</div>
