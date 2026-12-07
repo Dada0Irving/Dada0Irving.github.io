@@ -576,13 +576,18 @@ a.inst, .prof {
 .page__content a.inst--uiuc,      a.inst--uiuc      { color: $illini;    background: #ffe9dd; }
 .page__content a.inst--stanford,  a.inst--stanford  { color: $stanford;  background: #f9e7e7; }
 
-.page__content a.prof,
-.page__content span.prof,
+/* Professors share their school's color (lighter background, normal weight) */
+.page__content .prof,
 .prof {
-  color: #5b3cc4;
-  background: #f1edff;
   font-weight: 500;
+  color: #4a5361;
+  background: #f1f3f6;
 }
+
+.page__content .prof--gt,        .prof--gt        { color: $gt-gold;   background: #faf6ea; }
+.page__content .prof--princeton, .prof--princeton { color: $princeton; background: #fff6ec; }
+.page__content .prof--uiuc,      .prof--uiuc      { color: $illini;    background: #fff1e9; }
+.page__content .prof--stanford,  .prof--stanford  { color: $stanford;  background: #fcf0f0; }
 
 /* News emoji + LinkedIn embed */
 .news__text { flex: 1; min-width: 0; }
@@ -598,7 +603,7 @@ a.inst, .prof {
   iframe {
     display: block;
     width: 100%;
-    border: 1px solid $hairline;
+    border: 0;
     border-radius: 12px;
     background: #fff;
   }

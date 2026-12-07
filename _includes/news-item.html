@@ -5,7 +5,7 @@
     {% if item.emoji %}<span class="news__emoji" aria-hidden="true">{{ item.emoji }}</span>{% endif %}{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
     {% if item.linkedin %}
       <div class="news-embed">
-        <iframe src="https://www.linkedin.com/embed/feed/update/{{ item.linkedin }}?collapsed=1" height="{{ item.embed_height | default: 560 }}" frameborder="0" allowfullscreen loading="lazy" title="LinkedIn post"></iframe>
+        <iframe src="https://www.linkedin.com/embed/feed/update/{{ item.linkedin }}?collapsed=1" height="{{ item.embed_height | default: 735 }}" frameborder="0" allowfullscreen loading="lazy" title="LinkedIn post"></iframe>
       </div>
     {% endif %}
   </div>
