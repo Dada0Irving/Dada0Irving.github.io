@@ -1,0 +1,47 @@
+---
+layout: default
+---
+{% assign author = site.author %}
+<div class="home" id="main" role="main">
+
+  <aside class="home__profile" itemscope itemtype="http://schema.org/Person">
+    <img class="home__photo" src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="Photo of {{ author.name }}">
+    <div class="home__name" itemprop="name">{{ author.name }}</div>
+    <div class="home__role">Ph.D. Student in Computer Science</div>
+    <div class="home__role">School of Interactive Computing</div>
+    <div class="home__role">Georgia Institute of Technology</div>
+    {% if author.email %}
+      {% assign email_parts = author.email | split: "@" %}
+      <a class="home__email" href="mailto:{{ author.email }}">📩 {{ email_parts[0] }}[at]{{ email_parts[1] }}</a>
+    {% endif %}
+    <ul class="home__links">
+      <li><a href="{{ '/cv/' | relative_url }}"><i class="fas fa-file-alt" aria-hidden="true"></i> CV</a></li>
+      {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Scholar</a></li>{% endif %}
+      {% if author.github %}<li><a href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>{% endif %}
+      {% if author.twitter %}<li><a href="https://twitter.com/{{ author.twitter }}"><i class="fab fa-twitter" aria-hidden="true"></i> Twitter</a></li>{% endif %}
+      {% if author.orcid %}<li><a href="{{ author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a></li>{% endif %}
+      {% if author.youtube %}<li><a href="https://youtube.com/@{{ author.youtube }}"><i class="fab fa-youtube" aria-hidden="true"></i> YouTube</a></li>{% endif %}
+    </ul>
+  </aside>
+
+  <div class="home__main page__content">
+    {{ content }}
+  </div>
+
+  <aside class="home__news" id="news">
+    <h2>News</h2>
+    {% assign news_items = site.data.news %}
+    <ul class="news">
+      {% for item in news_items limit: 6 %}{% include news-item.html item=item embed="no" %}{% endfor %}
+    </ul>
+    {% if news_items.size > 6 %}
+    <details class="news-more">
+      <summary>Show more</summary>
+      <ul class="news">
+        {% for item in news_items offset: 6 %}{% include news-item.html item=item embed="no" %}{% endfor %}
+      </ul>
+    </details>
+    {% endif %}
+  </aside>
+
+</div>

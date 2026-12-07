@@ -2,7 +2,8 @@
 permalink: /
 title: "About"
 excerpt: "Owen Xingjian Zhang, Ph.D. student in Computer Science at Georgia Tech"
-author_profile: true
+layout: home
+author_profile: false
 redirect_from:
   - /about/
   - /about.html
@@ -17,6 +18,7 @@ redirect_from:
 <!-- End Google Tag Manager -->
 
 <section class="home-section home-section--first" id="about">
+  <h2>About</h2>
   <p>I am a 2nd year Ph.D. student in the School of Interactive Computing at {% include inst.html key="gt" %},
   advised by {% include prof.html key="gt" name="Dr. Munmun De Choudhury" url="https://www.munmund.net/" %}
   in the Social Dynamics and Wellbeing Lab.</p>
@@ -28,34 +30,36 @@ redirect_from:
 
 <section class="home-section" id="research">
   <h2>Research</h2>
-  <p>My research sits at the intersection of <strong>Human-AI Interaction</strong>, <strong>Mental Health</strong>,
+  <p>My research sits in <strong>Human-AI Interaction</strong>, <strong>Mental Health</strong>,
   <strong>Conversational AI</strong>, <strong>Responsible AI</strong>, and <strong>Social Computing</strong>.
   I study how people experience AI systems in sensitive settings, and how to design those systems with the
   communities who rely on them.</p>
   <p>I am currently working on:</p>
-  <ul>
+  <ul class="research-list">
     <li>Co-designing a safety-first, clinically informed chatbot for adolescent mental health support with clinicians, adolescents, and parents.</li>
-    <li>Building a taxonomy of adolescent mental health stressors on social media, and finding where AI-based interventions can help.</li>
-    <li>Understanding how AI roles and support types shape how patients and providers perceive conversational AI in digital health.</li>
+    <li>Evaluating how conversational AI supports adolescents facing social media stressors. Many teens now turn to
+    chatbots for support, yet these systems are often not designed for their needs, and existing evaluations rely
+    largely on synthetic or clinician-written scenarios. Building on our adolescent social media stressor taxonomy,
+    we construct multi-turn conversations between simulated teens and LLMs spanning nine stressors, fourteen mental
+    health outcomes, and the pathways that connect them. We then introduce a teen-centric mitigation framework,
+    developed with youth co-researchers and clinicians, to test frontier LLMs: mapping where their responses help
+    and keep teens safe, and co-designing better responses with youth and clinicians where they fall short. We will
+    release the conversations with rated and corrected responses as a resource for evaluating and improving AI
+    support for adolescents.</li>
   </ul>
   <p>Previously, I studied community governance in decentralized social media, including blocklists and feed curation on Mastodon.</p>
 </section>
 
-<section class="home-section" id="news">
-  <h2>Recent News</h2>
-  {% assign news_items = site.data.news %}
-  <ul class="news">
-    {% for item in news_items limit: 5 %}{% include news-item.html item=item %}{% endfor %}
-  </ul>
-  {% if news_items.size > 5 %}
-  <details class="news-more">
-    <summary>Show more</summary>
-    <ul class="news">
-      {% for item in news_items offset: 5 %}{% include news-item.html item=item %}{% endfor %}
-    </ul>
-  </details>
-  {% endif %}
+{% assign featured = site.data.news | where_exp: "n", "n.linkedin" | first %}
+{% if featured %}
+<section class="home-section" id="featured">
+  <h2>Featured</h2>
+  <p class="featured__caption">{{ featured.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+  <div class="news-embed">
+    <iframe src="https://www.linkedin.com/embed/feed/update/{{ featured.linkedin }}?collapsed=1" frameborder="0" allowfullscreen loading="lazy" title="LinkedIn post"></iframe>
+  </div>
 </section>
+{% endif %}
 
 <section class="home-section" id="publications">
   <div class="pubs-head">

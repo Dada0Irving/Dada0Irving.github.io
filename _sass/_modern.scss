@@ -693,3 +693,203 @@ body {
     border-radius: 8px;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Homepage layout (after raynez.art): photo + profile + news on the left,
+   content on the right; centered serif name in the masthead
+   -------------------------------------------------------------------------- */
+
+$lei-link: #1f7fa8;
+
+/* Masthead: gray links on the left, name centered */
+.masthead__inner-wrap { position: relative; }
+
+.masthead__brand {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .masthead__brand {
+    display: block;
+    text-align: center;
+    margin: 0.2em 0 0.35em;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.45rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: #111;
+    white-space: nowrap;
+
+    &:hover { color: #111; text-decoration: none; }
+  }
+
+  .masthead__inner-wrap { padding-top: 1.1em; padding-bottom: 1.1em; }
+  .greedy-nav .visible-links .masthead__menu-item--lg { display: none; }
+  .greedy-nav .visible-links { margin: 0 auto; }
+}
+
+/* Grid */
+.home {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  grid-template-areas:
+    "profile main"
+    "news    main";
+  grid-template-rows: auto 1fr;
+  column-gap: 3.5em;
+  max-width: 1200px;
+  margin: 2.5em auto 3em;
+  padding: 0 1.5em;
+}
+
+.home__profile { grid-area: profile; }
+.home__main    { grid-area: main; float: none; width: auto; padding: 0; margin: 0; }
+.home__news    { grid-area: news; margin-top: 2em; align-self: start; }
+
+.home__photo {
+  display: block;
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 1.1em;
+}
+
+.home__name {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #111;
+  margin-bottom: 0.3em;
+}
+
+.home__role {
+  font-size: 0.92rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+.home__email {
+  display: inline-block;
+  margin-top: 0.6em;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: $lei-link;
+}
+
+.home__links {
+  list-style: none;
+  margin: 0.9em 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em 1em;
+
+  li { margin: 0; }
+
+  a {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: $lei-link;
+
+    i { color: #6b7280; margin-right: 0.2em; }
+  }
+}
+
+/* News in the side column: "09/2026: text" */
+.home__news {
+  h2 {
+    font-weight: 500;
+    font-size: 1.3rem;
+    margin: 0 0 0.6em;
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid $hairline;
+
+    &:after { display: none; }
+  }
+
+  .news li {
+    display: block;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin: 0 0 0.75em;
+  }
+
+  .news__date {
+    display: inline;
+    font-size: inherit;
+    color: #111;
+    font-weight: 600;
+    padding: 0;
+
+    &:after { content: ":"; margin-right: 0.3em; }
+  }
+
+  .news__text { display: inline; }
+
+  a { color: $lei-link; font-weight: 600; }
+}
+
+/* Main column type and links */
+.home__main {
+  a { color: $lei-link; }
+  a:hover { color: darken($lei-link, 10%); }
+
+  h2 {
+    font-size: 1.4rem;
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid $hairline;
+  }
+}
+
+.home .home-section {
+  border-top: none;
+  padding: 0 0 1.8em;
+}
+
+.research-list li { margin-bottom: 0.5em; }
+
+.featured__caption { margin-bottom: 0.6em; }
+
+/* Princeton / UIUC / professors: not bold */
+.page__content a.inst--princeton, a.inst--princeton,
+.page__content a.inst--uiuc,      a.inst--uiuc,
+.page__content a.prof, .page__content span.prof, .prof {
+  font-weight: 400;
+}
+
+/* Publications: large thumbnail, gray buttons with teal text */
+.home .pub__thumb { flex: 0 0 220px; }
+
+.home .pub__title { font-size: 1.05rem; }
+
+.page__content a.pub__btn,
+a.pub__btn {
+  border: none;
+  border-radius: 4px;
+  background: #f0f1f3;
+  color: $lei-link;
+  font-weight: 600;
+  padding: 0.25em 0.8em;
+
+  &:hover { background: #e3e6ea; color: darken($lei-link, 10%); }
+}
+
+@media (max-width: 924px) {
+  .home {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "profile" "main" "news";
+    margin-top: 1.5em;
+  }
+
+  .home__profile {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr);
+    column-gap: 1.1em;
+    align-items: start;
+    margin-bottom: 1.8em;
+
+    .home__photo { grid-row: span 7; margin: 0; }
+  }
+
+  .home__news { margin-top: 0; }
+  .home .pub__thumb { flex-basis: 170px; }
+}
