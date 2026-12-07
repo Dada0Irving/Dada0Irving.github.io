@@ -1,0 +1,1 @@
+{% assign i = site.data.institutions[include.key] %}<a class="inst inst--{{ include.key }}" href="{{ i.url }}"><span class="inst__icon" aria-hidden="true">{{ i.emoji }}</span>{{ include.name | default: i.name }}</a>

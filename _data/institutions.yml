@@ -1,0 +1,17 @@
+# Inline school "logos" used on the homepage. Colors live in _sass/_modern.scss (.inst--<key>).
+gt:
+  name: "Georgia Tech"
+  emoji: "🐝"
+  url: "https://www.gatech.edu/"
+princeton:
+  name: "Princeton University"
+  emoji: "🐯"
+  url: "https://www.princeton.edu/"
+uiuc:
+  name: "UIUC"
+  emoji: "🔶"
+  url: "https://illinois.edu/"
+stanford:
+  name: "Stanford"
+  emoji: "🌲"
+  url: "https://www.stanford.edu/"

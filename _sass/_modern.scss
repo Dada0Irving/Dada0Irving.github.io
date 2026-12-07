@@ -542,3 +542,79 @@ a.pub__btn {
   .pub__thumb { flex-basis: auto; max-width: 220px; }
   .news li { flex-direction: column; gap: 0; }
 }
+
+/* --------------------------------------------------------------------------
+   Inline school / professor pills
+   -------------------------------------------------------------------------- */
+
+$gt-gold     : #8a7a3f;
+$princeton   : #c25e00;
+$illini      : #13294b;
+$stanford    : #8c1515;
+
+.page__content a.inst,
+.page__content a.prof,
+.page__content span.prof,
+a.inst, .prof {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  padding: 0 0.45em;
+  border-radius: 6px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  line-height: 1.5;
+
+  &:hover { text-decoration: none; filter: brightness(0.95); }
+}
+
+.inst__icon, .prof__icon { font-size: 0.95em; }
+
+.page__content a.inst--gt,        a.inst--gt        { color: $gt-gold;   background: #f6f1e1; }
+.page__content a.inst--princeton, a.inst--princeton { color: $princeton; background: #fff0e0; }
+.page__content a.inst--uiuc,      a.inst--uiuc      { color: $illini;    background: #ffe9dd; }
+.page__content a.inst--stanford,  a.inst--stanford  { color: $stanford;  background: #f9e7e7; }
+
+.page__content a.prof,
+.page__content span.prof,
+.prof {
+  color: #5b3cc4;
+  background: #f1edff;
+  font-weight: 500;
+}
+
+/* News emoji + LinkedIn embed */
+.news__text { flex: 1; min-width: 0; }
+
+.news__emoji {
+  margin-right: 0.35em;
+}
+
+.news-embed {
+  margin: 0.7em 0 0.4em;
+  max-width: 504px;
+
+  iframe {
+    display: block;
+    width: 100%;
+    border: 1px solid $hairline;
+    border-radius: 12px;
+    background: #fff;
+  }
+}
+
+/* Publication status colors + year */
+.pub__badge--review { background: #fff4db; color: #8a5a00; }
+.pub__badge--prep   { background: #eef0f3; color: #4a5361; }
+
+.pub__tile--review { background: linear-gradient(135deg, #fff4db, #ffe9f0); color: #8a5a00; }
+.pub__tile--prep   { background: linear-gradient(135deg, #f1f3f6, #e9edf3); color: #4a5361; }
+
+.pub__year {
+  margin-left: 0.4em;
+  padding-left: 0.5em;
+  border-left: 1px solid $hairline;
+  color: $muted;
+  font-variant-numeric: tabular-nums;
+}

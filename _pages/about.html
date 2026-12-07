@@ -17,12 +17,12 @@ redirect_from:
 <!-- End Google Tag Manager -->
 
 <section class="home-section home-section--first" id="about">
-  <p>I am a Ph.D. student in Computer Science at <a href="https://www.gatech.edu/">Georgia Tech</a>, advised by
-  Dr. <a href="https://www.munmund.net/">Munmun De Choudhury</a> in the Social Dynamics and Wellbeing Lab.
-  Before this, I received my M.S. in Computer Science from <a href="https://www.princeton.edu/">Princeton University</a>,
-  where I was advised by Dr. Andrés Monroy-Hernández, and my B.S. in Mathematics &amp; Computer Science from the
-  <a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a>, where I wrote my senior thesis with
-  Dr. Karrie Karahalios.</p>
+  <p>I am a Ph.D. student in Computer Science at {% include inst.html key="gt" %}, advised by
+  {% include prof.html name="Dr. Munmun De Choudhury" url="https://www.munmund.net/" %} in the Social Dynamics and Wellbeing Lab.
+  Before this, I received my M.S. in Computer Science from {% include inst.html key="princeton" %},
+  where I was advised by {% include prof.html name="Dr. Andrés Monroy-Hernández" url="https://www.andresmh.com/" %},
+  and my B.S. in Mathematics &amp; Computer Science from {% include inst.html key="uiuc" name="University of Illinois Urbana-Champaign" %},
+  where I wrote my senior thesis with {% include prof.html name="Dr. Karrie Karahalios" %}.</p>
 </section>
 
 <section class="home-section" id="research">
@@ -42,18 +42,15 @@ redirect_from:
 
 <section class="home-section" id="news">
   <h2>Recent News</h2>
+  {% assign news_items = site.data.news %}
   <ul class="news">
-    {% for item in site.data.news limit: 5 %}
-      <li><span class="news__date">{{ item.date }}</span><span class="news__text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
-    {% endfor %}
+    {% for item in news_items limit: 5 %}{% include news-item.html item=item %}{% endfor %}
   </ul>
-  {% if site.data.news.size > 5 %}
+  {% if news_items.size > 5 %}
   <details class="news-more">
     <summary>Show more</summary>
     <ul class="news">
-      {% for item in site.data.news offset: 5 %}
-        <li><span class="news__date">{{ item.date }}</span><span class="news__text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
-      {% endfor %}
+      {% for item in news_items offset: 5 %}{% include news-item.html item=item %}{% endfor %}
     </ul>
   </details>
   {% endif %}
