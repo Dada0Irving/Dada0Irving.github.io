@@ -972,3 +972,13 @@ a.pub__btn {
   border-radius: 8px;
   margin: 0.3em 0 0.6em;
 }
+
+.news-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+  margin-left: 0.4em;
+  vertical-align: baseline;
+
+  a.pub__btn { font-size: 0.75rem; padding: 0.1em 0.6em; }
+}
