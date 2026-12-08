@@ -1,1 +1,1 @@
-{% if include.url %}<a class="prof prof--{{ include.key }}" href="{{ include.url }}">{{ include.name }}</a>{% else %}<span class="prof prof--{{ include.key }}">{{ include.name }}</span>{% endif %}
+{% if include.url %}<a class="prof prof--{{ include.key }}{% if include.bold %} prof--bold{% endif %}" href="{{ include.url }}">{{ include.name }}</a>{% else %}<span class="prof prof--{{ include.key }}{% if include.bold %} prof--bold{% endif %}">{{ include.name }}</span>{% endif %}

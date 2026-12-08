@@ -3,9 +3,13 @@
   <span class="news__date">{{ item.date }}</span>
   <div class="news__text">
     {% if item.emoji %}<span class="news__emoji" aria-hidden="true">{{ item.emoji }}</span>{% endif %}{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
-    {% if item.linkedin and include.embed != "no" %}
-      <div class="news-embed">
-        <iframe src="https://www.linkedin.com/embed/feed/update/{{ item.linkedin }}?collapsed=1" frameborder="0" allowfullscreen loading="lazy" title="LinkedIn post"></iframe>
+    {% if item.image %}
+      <div class="news-card">
+        <a class="news-card__img" href="{% if item.linkedin %}https://www.linkedin.com/feed/update/{{ item.linkedin }}/{% else %}{{ item.slides | relative_url }}{% endif %}"><img src="{{ item.image | relative_url }}" alt="" loading="lazy"></a>
+        <div class="news-card__links">
+          {% if item.linkedin %}<a class="pub__btn" href="https://www.linkedin.com/feed/update/{{ item.linkedin }}/"><i class="fab fa-linkedin" aria-hidden="true"></i> View on LinkedIn</a>{% endif %}
+          {% if item.slides %}<a class="pub__btn" href="{{ item.slides | relative_url }}"><i class="fas fa-chalkboard" aria-hidden="true"></i> Talk slides</a>{% endif %}
+        </div>
       </div>
     {% endif %}
   </div>

@@ -2,8 +2,9 @@
 #   date    : shown as written (e.g. "2026 / 09")
 #   emoji   : optional icon shown before the text
 #   text    : Markdown is allowed
-#   linkedin: optional LinkedIn post id (urn:li:share:… or urn:li:activity:…) to embed the post under the item
-# The first 5 items are shown; the rest go under "Show more".
+#   linkedin: optional LinkedIn post id (urn:li:share:… or urn:li:activity:…); with `image`, shows a card under the item
+#   image   : high-res 16:9 image for that card; slides: optional link to the talk page
+# The first 6 items are shown; the rest go under "Show more".
 
 - date: "2026"
   emoji: "📝"
@@ -13,6 +14,8 @@
   emoji: "🐘"
   text: "Our #CSCW2026 paper [**Understanding Community-Level Blocklists in Decentralized Social Media**](https://doi.org/10.1145/3817026) is out! Of 1,800+ Mastodon instances we analyzed, only 20% share their blocklists."
   linkedin: "urn:li:share:7510544429741436928"
+  image: "/images/talks/cscw2026-blocklists.jpg"
+  slides: "/talks/2026-10-cscw2026-blocklists"
 
 - date: "2026"
   emoji: "📄"

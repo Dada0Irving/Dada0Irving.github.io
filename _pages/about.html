@@ -20,7 +20,7 @@ redirect_from:
 <section class="home-section home-section--first" id="about">
   <h2>About</h2>
   <p>I am a 2nd year Ph.D. student in the School of Interactive Computing at {% include inst.html key="gt" %},
-  advised by {% include prof.html key="gt" name="Dr. Munmun De Choudhury" url="https://www.munmund.net/" %}
+  advised by {% include prof.html key="gt" name="Dr. Munmun De Choudhury" url="https://www.munmund.net/" bold="true" %}
   in the Social Dynamics and Wellbeing Lab.</p>
   <p>Before my Ph.D., I received my M.S. in Computer Science from {% include inst.html key="princeton" %},
   where I was advised by {% include prof.html key="princeton" name="Dr. Andrés Monroy-Hernández" url="https://www.andresmh.com/" %},
@@ -39,19 +39,23 @@ redirect_from:
     <li>Co-designing a safety-first, clinically informed chatbot for adolescent mental health support with clinicians, adolescents, and parents.</li>
     <li>Evaluating how well LLMs support adolescents facing social media stressors: building multi-turn teen&ndash;LLM conversations grounded in our stressor taxonomy, and a teen-centric framework co-developed with youth and clinicians to test where frontier models help, where they fall short, and how to improve their responses.</li>
   </ul>
-  <p>Previously, I studied community governance in decentralized social media, including blocklists and feed curation on Mastodon.</p>
 </section>
 
-{% assign featured = site.data.news | where_exp: "n", "n.linkedin" | first %}
-{% if featured %}
-<section class="home-section" id="featured">
-  <h2>Featured</h2>
-  <p class="featured__caption">{{ featured.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
-  <div class="news-embed">
-    <iframe src="https://www.linkedin.com/embed/feed/update/{{ featured.linkedin }}?collapsed=1" frameborder="0" allowfullscreen loading="lazy" title="LinkedIn post"></iframe>
-  </div>
+<section class="home-section" id="news">
+  <h2>News</h2>
+  {% assign news_items = site.data.news %}
+  <ul class="news">
+    {% for item in news_items limit: 6 %}{% include news-item.html item=item %}{% endfor %}
+  </ul>
+  {% if news_items.size > 6 %}
+  <details class="news-more">
+    <summary>Show more</summary>
+    <ul class="news">
+      {% for item in news_items offset: 6 %}{% include news-item.html item=item %}{% endfor %}
+    </ul>
+  </details>
+  {% endif %}
 </section>
-{% endif %}
 
 <section class="home-section" id="publications">
   <div class="pubs-head">

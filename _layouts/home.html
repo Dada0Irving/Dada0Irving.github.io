@@ -24,20 +24,4 @@ layout: default
     {{ content }}
   </div>
 
-  <aside class="home__news" id="news">
-    <h2>News</h2>
-    {% assign news_items = site.data.news %}
-    <ul class="news">
-      {% for item in news_items limit: 6 %}{% include news-item.html item=item embed="no" %}{% endfor %}
-    </ul>
-    {% if news_items.size > 6 %}
-    <details class="news-more">
-      <summary>Show more</summary>
-      <ul class="news">
-        {% for item in news_items offset: 6 %}{% include news-item.html item=item embed="no" %}{% endfor %}
-      </ul>
-    </details>
-    {% endif %}
-  </aside>
-
 </div>
