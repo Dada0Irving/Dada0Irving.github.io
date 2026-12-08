@@ -15,7 +15,7 @@ layout: default
       <a class="home__email" href="mailto:{{ author.email }}">📩 {{ email_parts[0] }}[at]{{ email_parts[1] }}</a>
     {% endif %}
     <ul class="home__links">
-      <li><a href="{{ '/cv/' | relative_url }}"><i class="fas fa-file-alt" aria-hidden="true"></i> CV</a></li>
+      <li><a href="{{ '/_pages/Zhang_Owen_CV.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fas fa-file-alt" aria-hidden="true"></i> CV</a></li>
       {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Scholar</a></li>{% endif %}
     </ul>
   </aside>

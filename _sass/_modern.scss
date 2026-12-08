@@ -982,3 +982,18 @@ a.pub__btn {
 
   a.pub__btn { font-size: 0.75rem; padding: 0.1em 0.6em; }
 }
+
+/* Paper buttons on the venue line */
+.pub__venue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35em 0;
+}
+
+.page__content a.pub__btn--inline,
+a.pub__btn--inline {
+  margin-left: 0.7em;
+  font-size: 0.75rem;
+  padding: 0.1em 0.7em;
+}

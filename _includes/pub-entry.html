@@ -15,12 +15,8 @@
       <span class="pub__badge pub__badge--{{ pub.status | default: 'published' }}">{{ pub.venue }}</span>
       {% if pub.venue_full %}<span class="pub__venue-full">{{ pub.venue_full }}</span>{% endif %}
       {% if pub.year %}<span class="pub__year">{{ pub.year }}</span>{% endif %}
+      {% for l in pub.links %}<a class="pub__btn pub__btn--inline" href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
     </div>
-    {% if pub.links %}
-      <div class="pub__links">
-        {% for l in pub.links %}<a class="pub__btn" href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
-      </div>
-    {% endif %}
     {% if pub.note %}<p class="pub__note">{{ pub.note }}</p>{% endif %}
   </div>
 </li>
